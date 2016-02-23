@@ -7,5 +7,3 @@ Use this Wiki to keep track of:
   - [[events|Events]]
   - [[acquisition requests|Acquisition]]
   - [[rules/guidelines/conventions|War and Peace]]
-
-If you're a card-carrying member, [open an issue](https://github.com/SmallHallMakerspace/meta/issues/new) for access.
