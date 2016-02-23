@@ -8,4 +8,4 @@ Use this Wiki to keep track of:
   - [[acquisition requests|acquisition]]
   - [[rules/guidelines/conventions|war-and-peace]]
 
-If you're a card-carrying member, [open an issue](https://github.com/SmallHallMakerspace/wiki/issues/new) for access.
+If you're a card-carrying member, [open an issue](https://github.com/SmallHallMakerspace/meta/issues/new) for access.
