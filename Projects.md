@@ -1,6 +1,6 @@
 ## Infrastructure
 
-  - [[(this wiki)|About]]
+  - [[(this wiki)|About the Wiki]]
   - [[Cluster]]
 
 ## Collaborations
