@@ -1,4 +1,4 @@
-We have the following equipment available to [[registered users|Registration]] and to the public in [[Open Build]] events. We do not currently charge for the use of this equipment.
+We have the following equipment available to [[registered users|Registration]] and to the public in [[Open Build]] events. We do not currently charge for the use of this equipment. This list is incomplete; please [add to it](https://github.com/SmallHallMakerspace/meta/wiki/Equipment/_edit)!
 
 ## Printing tools
 
