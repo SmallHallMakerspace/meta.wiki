@@ -4,6 +4,7 @@ Use this Wiki to keep track of:
 
   - your [[projects|Projects]] and their status
   - operation of shared [[equipment|Equipment]] and [[consumables|Consumables]]
+  - [[requests for help|Help Wanted]] from other users
   - [[events|Events]]
   - [[acquisition requests|Acquisition]]
   - [[rules/guidelines/conventions|War and Peace]]
