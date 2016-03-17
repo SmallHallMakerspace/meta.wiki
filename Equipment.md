@@ -1,11 +1,19 @@
 We have the following equipment available to [[registered users|Registration]] and to the public in [[Open Build]] events. We do not currently charge for the use of this equipment.
 
-## 3D tools
+## Printing tools
 
   - a [[Makerbot Replicator]], a [[3D printer|3D Printing]] (more new)
   - an [[Ultimaker 2]], a [[3D printer|3D Printing]] (less new)
+
+## Cutting tools
+
+  - a [[laser cutter|Laser Cutter]] ([currently being moved](http://physics.wm.edu/pipermail/makerspace-users/2016-March/000105.html) from the fume hood to the clean room)
   - an experimental dremel-based CNC router
+
+## 3D support
+
   - a 3D scanner
+  - a [Leapmotion device](https://www.leapmotion.com/)
 
 ## Soldering
 
@@ -31,5 +39,4 @@ We have the following equipment available to [[registered users|Registration]] a
 ## Office supplies
 
   - a 2D printer
-
 Please add to this list!
