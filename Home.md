@@ -1,4 +1,4 @@
-Welcome to the Small Hall Makerspace! Learn more about us [[here|About]].
+Welcome to the Small Hall Makerspace! Learn more about us [[here|About the Space]].
 
 Use this Wiki to keep track of:
 
