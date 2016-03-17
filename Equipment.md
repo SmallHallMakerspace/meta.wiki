@@ -39,4 +39,5 @@ We have the following equipment available to [[registered users|Registration]] a
 ## Office supplies
 
   - a 2D printer
+
 Please add to this list!
