@@ -3,6 +3,10 @@
   - [[(this wiki)|About the Wiki]]
   - [[Cluster]]
 
+## Toys
+
+  - [[Web-enabled LED strip|Particle.io LED Strip]]
+
 ## Collaborations
 
   - [[Robo-ops]]
