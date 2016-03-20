@@ -40,4 +40,8 @@ We have the following equipment available to [[registered users|Registration]] a
 
   - a 2D printer
 
+## Toys
+
+  - [[Web-enabled LED strip|Particle.io LED Strip]]
+
 Please add to this list!
