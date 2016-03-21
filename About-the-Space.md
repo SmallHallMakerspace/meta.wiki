@@ -1,3 +1,5 @@
 The Small Hall Makerspace at [William & Mary](http://www.wm.edu/) in [Small Hall](https://www.google.com/maps/place/Small+Hall,+300+Ukrop+Way,+Williamsburg,+VA+23185) 143 is a location where people with common interests in technology and design can meet, socialize and/or [[collaborate|Help Wanted]]. The makerspace can be viewed as an open community lab incorporating elements of a machine shop, a workshop and/or studio where makers can come together to share resources and knowledge to build and make [[things|Projects]]. The makerspace provides the [[tools|Equipment]], the makers bring their creativity. Every Saturday at 1pm we have an [[Open Build]] Event (exceptions include W&M home football games and when the Small Hall Makerspace is doing Saturday outreach [[events|Events]]).
 
 Although the Makerspace is physically located within the physics department, use of the space is not limited to physics students.
+
+Also, check out our [mailing list](http://physics.wm.edu/cgi-bin/mailman/listinfo/makerspace-users) and [official W&M webpage](http://www.wm.edu/as/physics/resources/makerspace/).
