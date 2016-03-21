@@ -7,4 +7,4 @@ Use this Wiki to keep track of:
   - [[requests for help|Help Wanted]] from other users
   - [[events|Events]]
   - [[acquisition requests|Acquisition]]
-  - [[rules/guidelines/conventions|War and Peace]]
+  - [[rules/guidelines/conventions|Makerspace Rules of Conduct]]
