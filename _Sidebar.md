@@ -1,0 +1,1 @@
+Please edit boldly! Add your own projects, events, knowledge. Members: [open an issue](https://github.com/SmallHallMakerspace/meta/issues/new) for access.
