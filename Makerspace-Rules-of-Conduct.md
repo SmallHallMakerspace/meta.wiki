@@ -1,6 +1,4 @@
-# Makerspace Rules of Conduct
-
-_E/N: This section represents an official document; please keep the text below verbatim._
+_E/N: This page represents an official document; please keep the text below verbatim._
 
 ### 1. Read and sign the standard operating procedures before you begin working
 
