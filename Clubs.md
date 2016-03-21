@@ -32,7 +32,7 @@ Contact: [`wmdesignthinkingclub` on Facebook](https://www.facebook.com/wmdesignt
 
 ### W&M TribeHacks
 
-TribeHacks was the first collegiate hackathon hosted at the College of William & Mary on March 29-30, 2014. A hackathon is an opportunity for innovative students to come together and bring their software ideas to life. In as little as 24 hours, students working either individually or in a team as large as four can create applications on whatever platform they desire, all within the confines of our lovely Swem Library.
+[TribeHacks](http://www.tribehacks.com/) was the first collegiate hackathon hosted at the College of William & Mary on March 29-30, 2014. A hackathon is an opportunity for innovative students to come together and bring their software ideas to life. In as little as 24 hours, students working either individually or in a team as large as four can create applications on whatever platform they desire, all within the confines of our lovely Swem Library.
 
 A partnership between TribeHacks and the Small Hall Makerspace lead to significant outside investments through corporate sponsorship (credit to Joe Soultanis).
 
