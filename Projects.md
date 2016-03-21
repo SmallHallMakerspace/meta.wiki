@@ -1,6 +1,7 @@
 ## Infrastructure
 
   - [[(this wiki)|About the Wiki]]
+  - [[Workstations]] with various operating systems
   - [[Cluster]]
 
 ## Toys
