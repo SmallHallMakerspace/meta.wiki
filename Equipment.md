@@ -12,14 +12,34 @@ We have the following equipment available to [[registered users|Registration]] a
 
 ## 3D support
 
-  - a 3D scanner
+  - an [iSense 3D scanner](www.3dsystems.com/shop/isense)
   - a [Leapmotion device](https://www.leapmotion.com/)
+  - 3D filament extruder
 
-## Soldering
+## Computing devices
+
+  - pebble smart watches
+  - [[Oculus Rift]] virtual reality head-sets
+  - computers with various open source operating system distributions [[(in progress)|Workstations]]
+
+## Electronics & Soldering
 
   - soldering stations (temperature-controlled irons, metal stands with sponges, silver solder)
+  - a broad selection of analog and digital components
+  - solderless bread boards
+  - a signal generator
+  - multimeters
+  - an oscilloscope
+  - soldering stations
+  - electronic circuit analysis software
+  - printed circuit board design software
   - a pair of table-mounted magnifying glasses with built-in lighting
   - [third hand](http://gaussmarkov.net/images/thirdhand.png) devices
+
+## Robotics
+
+  - Arduino digital electronic prototyping boards, project kits
+  - Raspberry Pi "credit-card sized computer"
 
 ## [[Audio]]
 
