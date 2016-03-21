@@ -20,7 +20,7 @@ Contact: `modelrocketry` at-sign `email.wm.edu`
 
 ### W&M Innoviation Design Studio
 
-The Jim and Bobbie Ukrop Innovation & Design Studio is a space in which a wide variety of students, young and young-at-heart, can come together to learn and practice a new set of skills and a different mindset.  We are especially focused on skills that enable and promote innovation through collaboration, and the mindset we aspire to is best described as a growth-mindset, focused on learning how to identify and solve big problems, and pursue great opportunities.
+The [Jim and Bobbie Ukrop Innovation & Design Studio](http://www.wmidstudio.com/) is a space in which a wide variety of students, young and young-at-heart, can come together to learn and practice a new set of skills and a different mindset.  We are especially focused on skills that enable and promote innovation through collaboration, and the mindset we aspire to is best described as a growth-mindset, focused on learning how to identify and solve big problems, and pursue great opportunities.
 
 Contact: `idstudio` at-sign `wm.edu`
 
