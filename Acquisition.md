@@ -4,5 +4,5 @@ Put links for equipment you think the space should buy here!
   - Solderless breadboards (25 lines, short)
   - Proto boards (something like [these](http://www.hobbytronics.co.za/content/images/thumbs/0000356_protoboard.jpeg))
   - Transistor Tester kit (like [this one](http://www.amazon.com/M12864-Graphics-Version-Transistor-Tester/dp/B013OOZLA2)): identifies mystery ICs and gives resistance/capacitance/inductance/IC pinouts/voltage drop/diode direction. Could save a lot of time when cleaning up the space.
-  - FTDI breakout 1x [3.3v]( https://www.sparkfun.com/products/9873) and 1x [5v](https://www.sparkfun.com/products/9716))
+  - FTDI breakout (1x [3.3v]( https://www.sparkfun.com/products/9873) and 1x [5v](https://www.sparkfun.com/products/9716))
  
