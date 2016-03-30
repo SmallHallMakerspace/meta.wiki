@@ -7,7 +7,7 @@ We have the following equipment available to [[registered users|Registration]] a
 
 ## Cutting tools
 
-  - a [[laser cutter|Laser Cutter]] ([currently being moved](http://physics.wm.edu/pipermail/makerspace-users/2016-March/000105.html) from the fume hood to the clean room)
+  - a [[laser cutter|Laser Cutter]] in the clean room
   - an experimental dremel-based CNC router
 
 ## 3D support
