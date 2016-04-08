@@ -30,6 +30,7 @@ We have the following equipment available to [[registered users|Registration]] a
   - a signal generator
   - multimeters
   - an oscilloscope
+  	- This oscilloscope can save wave froms to USB, however it does it in the .wfm file format. This file format is difficult to read so I suggest [using this python script](https://github.com/mabl/pyRigolWFM) to convert to a CSV file. If you need any help with this please [[request it|Help-Wanted]].
   - soldering stations
   - electronic circuit analysis software
   - printed circuit board design software
