@@ -25,3 +25,6 @@
   - [[Learn to Solder Kit]]
   - [[Speaking Freely]]: Events about how to encrypt communication
   - [[Open Build]]: A weekly invitation to non-members to visit and use the space
+ 
+## Research 
+  - [SharkDuino](http://wlaney.blogs.wm.edu/)
