@@ -36,6 +36,7 @@ We have the following equipment available to [[registered users|Registration]] a
   - printed circuit board design software
   - a pair of table-mounted magnifying glasses with built-in lighting
   - [third hand](http://gaussmarkov.net/images/thirdhand.png) devices
+  - solder reflow oven
 
 ## Robotics
 
