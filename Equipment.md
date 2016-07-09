@@ -1,5 +1,11 @@
 We have the following equipment available to [[registered users|Registration]] and to the public in [[Open Build]] events. We do not currently charge for the use of this equipment. This list is incomplete; please [add to it](https://github.com/SmallHallMakerspace/meta/wiki/Equipment/_edit)!
 
+## Computing devices
+
+  - computing [[Workstations]]
+  - pebble smart watches
+  - [[Oculus Rift]] virtual reality head-sets
+
 ## Printing tools
 
   - a [[Makerbot Replicator]], a [[3D printer|3D Printing]] (more new)
@@ -15,12 +21,6 @@ We have the following equipment available to [[registered users|Registration]] a
   - an [iSense 3D scanner](www.3dsystems.com/shop/isense)
   - a [Leapmotion device](https://www.leapmotion.com/)
   - 3D filament extruder
-
-## Computing devices
-
-  - pebble smart watches
-  - [[Oculus Rift]] virtual reality head-sets
-  - computers with various open source operating system distributions [[(in progress)|Workstations]]
 
 ## Electronics & Soldering
 
